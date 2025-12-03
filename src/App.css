@@ -1,0 +1,163 @@
+/* Page background (soft blue gradient) */
+.page-bg {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #7fd3f6 0%, #59b9e6 50%, #4aa8db 100%);
+  font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+/* Card */
+.card {
+  width: 380px;
+  max-width: calc(100% - 40px);
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: 18px;
+  padding: 26px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.12), inset 0 1px 0 rgba(255,255,255,0.6);
+  border: 1px solid rgba(0,0,0,0.03);
+}
+
+/* Title */
+.card-title {
+  margin: 0 0 16px 0;
+  font-size: 24px;
+  text-align: center;
+  color: #263238;
+  letter-spacing: 0.2px;
+}
+
+/* Input row */
+.input-row {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+/* text input */
+.task-input {
+  flex: 1;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(0,0,0,0.12);
+  background: rgba(255,255,255,0.9);
+  outline: none;
+  font-size: 14px;
+  box-shadow: inset 0 1px 0 rgba(0,0,0,0.02);
+}
+
+.task-input:focus {
+  border-color: rgba(34,150,243,0.9);
+  box-shadow: 0 0 0 4px rgba(34,150,243,0.08);
+}
+
+/* Buttons on right of input (Add/Update/Cancel) */
+.right-buttons {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+/* Button base */
+.btn {
+  padding: 8px 12px;
+  border-radius: 12px;
+  font-size: 13px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.08s ease, box-shadow 0.08s ease;
+  box-shadow: 0 3px 0 rgba(0,0,0,0.08);
+  background: #e0e7ef;
+  color: #16324a;
+}
+
+/* Primary Blue button */
+.btn.primary {
+  background: linear-gradient(180deg,#2f9be6,#1f7fd1);
+  color: #fff;
+  box-shadow: 0 6px 14px rgba(31,127,209,0.24);
+}
+
+/* Ghost (cancel) */
+.btn.ghost {
+  background: transparent;
+  border: 1px solid rgba(0,0,0,0.06);
+  color: #16324a;
+}
+
+/* small pill style for Edit/Delete */
+.btn.small {
+  padding: 6px 10px;
+  border-radius: 14px;
+  font-size: 12px;
+}
+
+/* danger delete button */
+.btn.danger {
+  background: linear-gradient(180deg,#3bb0ff,#2e93e6);
+  color: white;
+  box-shadow: 0 4px 10px rgba(46,147,230,0.18);
+}
+
+/* todo list */
+.todo-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: block;
+}
+
+/* list item */
+.todo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 10px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  background: rgba(0,0,0,0.02);
+}
+
+/* todo text */
+.todo-text {
+  flex: 1;
+  cursor: pointer;
+  padding-right: 12px;
+  color: #333;
+  font-size: 15px;
+  word-break: break-word;
+}
+
+/* completed style */
+.todo-text.completed {
+  text-decoration: line-through;
+  color: #7aa57a;
+  opacity: 0.9;
+}
+
+/* actions area (edit/delete) */
+.item-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+/* responsive adjustments */
+@media (max-width: 420px) {
+  .card {
+    width: 95%;
+    padding: 18px;
+  }
+
+  .card-title {
+    font-size: 20px;
+  }
+
+  .btn.primary {
+    padding: 8px 10px;
+  }
+}
